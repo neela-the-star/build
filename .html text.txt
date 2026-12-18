@@ -1,0 +1,25 @@
+<h1>TASTY FOOD RESTAURANT</h1>
+<h3>welcome to our restaurant</h3>
+<p>delicious food/fresh taste/best quality</p>
+<hr>
+<h2> FOOD MENU</h></centre>
+<h2>breakfast</h2>
+<ul>
+  <li>idli -$30</li>class="https://bakinghermann.com/wp-content/uploads/2024/02/Idli-2040-1638x2048.jpg"
+  <li>dosa -$40</li>"https://bakinghermann.com/wp-content/uploads/2024/02/Idli-2040-1638x2048.jpg"
+  <li>pongal -$50</li>"https://www.sizzlingtastebuds.com/wp-content/uploads/2019/04/4.png"
+  <li>poori -$45</li>"https://cdn3.foodviva.com/static-content/food-images/indian-recipes/golgappa-puri/golgappa-puri.jpg"
+</ul>
+<h2>lunch</h2>
+<ul>
+  <li>veg meals -$100</li>
+  <li>chicken briyani -$150</li>
+  <li>veg briyani -$120</li>
+  <li>curd rice -$50</li>
+</ul>
+<hr>
+<center>
+  <h2thank you! visit again</h2>
+<p>contact:9652348715</p>
+<p>2026 tasty food restaurant</p>
+  </centre>
